@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APL Logistics - Global Supply Chain Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="main-nav">
+                <div class="logo">
+                    <a href="index.html">APL Logistics</a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#" class="nav-link">Solutions</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">News & Announcements</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link track-link">Track & Trace</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link nav-button">Contact Us</a></li>
+                </ul>
+                <button class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Track & Trace Modal -->
+    <div class="track-modal" id="trackModal">
+        <div class="track-modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Track A Shipment</h2>
+            <form class="track-form">
+                <div class="form-group">
+                    <label for="trackingType">Select Tracking Type *</label>
+                    <select id="trackingType" name="trackingType" required>
+                        <option value="">Select Tracking Type:</option>
+                        <option value="booking">Booking</option>
+                        <option value="fcr">FCR</option>
+                        <option value="shipment">Shipment</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="referenceNumber">Enter your reference number for full visibility</label>
+                    <input type="text" id="referenceNumber" name="referenceNumber" placeholder="Reference Number">
+                </div>
+                <button type="submit" class="btn-primary">Start Tracking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="hero-text-static">APL LOGISTICS</span>
+                <span class="hero-text-rotating">
+                    <span class="rotating-text" data-text="Global Supply Chain Solutions">Global Supply Chain Solutions</span>
+                    <span class="rotating-text" data-text="End-to-End Logistics Excellence">End-to-End Logistics Excellence</span>
+                    <span class="rotating-text" data-text="Connecting Markets Worldwide">Connecting Markets Worldwide</span>
+                    <span class="rotating-text" data-text="Making The Impossible, Possible">Making The Impossible, Possible</span>
+                </span>
+            </h1>
+            <p class="hero-description">Delivering excellence in logistics across 60+ countries worldwide</p>
+            <div class="hero-buttons">
+                <a href="#solutions" class="btn-hero-primary">Our Solutions</a>
+                <a href="#contact" class="btn-hero-secondary">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-divider">
+            <svg viewBox="0 0 1440 150" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,150 Q360,60 720,80 T1440,70 L1440,150 Z" fill="white"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Markets Section -->
+    <section class="markets-section">
+        <div class="container">
+            <div class="markets-layout">
+                <!-- Central Globe with Content -->
+                <div class="markets-center">
+                    <div class="globe-graphic">
+                        <div class="globe-pattern"></div>
+                    </div>
+                    <div class="markets-content">
+                        <div class="red-line"></div>
+                        <h2>MARKETS WE SERVE</h2>
+                        <p class="tagline">DELIVERING RESULTS FOR INDUSTRY LEADERS</p>
+                        <p class="description">With over four decades of experience providing solutions to large-scale enterprises throughout the globe, we offer end-to-end logistics tailored for specific markets.</p>
+                    </div>
+                </div>
+
+                <!-- Market Cards Around Globe -->
+                <div class="market-card market-top-left">
+                    <div class="market-image-wrapper">
+                        <div class="market-image automotive"></div>
+                    </div>
+                    <h3>AUTOMOTIVE</h3>
+                </div>
+
+                <div class="market-card market-top-right">
+                    <div class="market-image-wrapper">
+                        <div class="market-image retail"></div>
+                    </div>
+                    <h3>RETAIL</h3>
+                </div>
+
+                <div class="market-card market-bottom-left">
+                    <div class="market-image-wrapper">
+                        <div class="market-image industrial"></div>
+                    </div>
+                    <h3>INDUSTRIAL</h3>
+                </div>
+
+                <div class="market-card market-bottom-right">
+                    <div class="market-image-wrapper">
+                        <div class="market-image consumer"></div>
+                    </div>
+                    <h3>CONSUMER</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions-section">
+        <div class="solutions-background"></div>
+        <div class="solutions-pattern"></div>
+        <div class="container">
+            <div class="solutions-content">
+                <h2 class="solutions-title">OUR SOLUTIONS</h2>
+                <div class="red-underline"></div>
+                <p class="solutions-subtitle">SCALABLE FOR EVERY PROJECT, ADAPTABLE FOR EVERY NEED</p>
+                <div class="solutions-text">
+                    <p>We are constantly updating our time-tested processes to meet modern market demands.</p>
+                    <p>We dive deep into your unique supply chain process, creating tailor-made solutions that work for you. Go ahead…challenge us.</p>
+                </div>
+            </div>
+            <div class="solutions-carousel-wrapper">
+                <div class="solutions-cards" id="solutionsCarousel">
+                    <div class="solution-card">
+                        <div class="solution-image">
+                            <img src="images/order managment.jpg" alt="Order Management">
+                        </div>
+                        <h3>Order Management – Panom</h3>
+                        <p>Comprehensive order management solutions that streamline your operations and enhance efficiency across your supply chain.</p>
+                    </div>
+                    <div class="solution-card">
+                        <div class="solution-image">
+                            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&h=600&fit=crop" alt="Distribution & Fulfillment">
+                        </div>
+                        <h3>Distribution & Fulfillment</h3>
+                        <p>End-to-end distribution and fulfillment services designed to optimize your inventory and delivery processes.</p>
+                    </div>
+                    <div class="solution-card">
+                        <div class="solution-image">
+                            <img src="images/Transportation.jpg" alt="Transportation">
+                        </div>
+                        <h3>Transportation</h3>
+                        <p>Reliable transportation solutions connecting your business to markets worldwide with seamless logistics support.</p>
+                    </div>
+                    <div class="solution-card">
+                        <div class="solution-image">
+                            <img src="images/Brokerate.jpg" alt="Customs Brokerage & Global Trade">
+                        </div>
+                        <h3>Customs Brokerage & Global Trade</h3>
+                        <p>Expert customs brokerage and global trade services to navigate international regulations and facilitate smooth cross-border operations.</p>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-prev" id="solutionsPrev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn carousel-next" id="solutionsNext">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-section">
+        <div class="why-choose-pattern"></div>
+        <div class="container">
+            <div class="why-choose-header">
+                <div class="red-line"></div>
+                <h2>WHY CHOOSE US</h2>
+                <p class="why-choose-subtitle">MAKING THE IMPOSSIBLE, POSSIBLE</p>
+            </div>
+            <div class="why-choose-grid">
+                <div class="why-card">
+                    <h3>Capabilities</h3>
+                    <p>We tirelessly troubleshoot to eliminate choke points, prevent stock depletion, streamline unnecessary redundancies, and make delays a thing of the past.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Mission</h3>
+                    <p>Our mission is to design, build and implement innovative, profitable and sustainable products and services that help customers meet demands globally.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Vision</h3>
+                    <p>APL Logistics seeks to be a premier, profitable provider of global supply-chain services to help enable sustainable trade and commerce worldwide.</p>
+                </div>
+            </div>
+            <div class="features-panels">
+                <div class="feature-panel adaptability">
+                    <div class="feature-background"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" stroke="#0066cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="12" r="3" stroke="#0066cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h4>ADAPTABILITY</h4>
+                        <p>We specialize in taking on complex problems, transforming them into easy-to-manage solutions that drive efficiency and success for our clients worldwide.</p>
+                    </div>
+                </div>
+                <div class="feature-panel experience">
+                    <div class="feature-background"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#0066cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h4>EXPERIENCE</h4>
+                        <p>With over 40 years' experience, we have the knowledge and expertise to address any challenge, anywhere in the world, delivering proven results.</p>
+                    </div>
+                </div>
+                <div class="feature-panel end-to-end">
+                    <div class="feature-background"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" stroke="#0066cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" stroke="#0066cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h4>END TO END SOLUTIONS</h4>
+                        <p>From the point of origin to the final destination, our comprehensive logistics solutions optimize your entire supply chain from beginning to end.</p>
+                    </div>
+                </div>
+                <div class="feature-panel social-responsibility">
+                    <div class="feature-background"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="#0066cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="9" cy="7" r="4" stroke="#0066cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" stroke="#0066cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" stroke="#0066cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h4>SOCIAL RESPONSIBILITY</h4>
+                        <p>We believe that it is not enough to simply do great work. Our Corporate Social Responsibility Program demands a genuine commitment to sustainability, accountability, and positive impact.</p>
+                    </div>
+                </div>
+                <div class="feature-panel reach">
+                    <div class="feature-background"></div>
+                    <div class="feature-content">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="#0066cc" stroke-width="2"/>
+                                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke="#0066cc" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="2" fill="#0066cc"/>
+                            </svg>
+                        </div>
+                        <h4>REACH</h4>
+                        <p>With offices in over 60 countries around the world, we have the global presence and capability to quickly address our clients' needs in even the most remote locations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Where We Operate Section -->
+    <section class="locations-section">
+        <div class="locations-divider">
+            <svg viewBox="0 0 1440 150" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,0 Q360,90 720,70 T1440,80 L1440,0 Z" fill="white"/>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="locations-layout">
+                <div class="locations-content">
+                    <div class="red-line"></div>
+                    <h2>WHERE WE OPERATE</h2>
+                    <p class="locations-subtitle">A GLOBAL FOOTPRINT FOR GLOBAL OPERATIONS</p>
+                    <p class="locations-description">With headquarters in key regions worldwide, we deliver local expertise on a global scale.</p>
+                </div>
+                <div class="locations-regions">
+                    <div class="region-item">
+                        <span class="region-dot" style="background-color: #20b2aa;"></span>
+                        <span>Africa</span>
+                    </div>
+                    <div class="region-item">
+                        <span class="region-dot" style="background-color: #ffd700;"></span>
+                        <span>Asia</span>
+                    </div>
+                    <div class="region-item">
+                        <span class="region-dot" style="background-color: #87ceeb;"></span>
+                        <span>Europe</span>
+                    </div>
+                    <div class="region-item">
+                        <span class="region-dot" style="background-color: #1e3a8a;"></span>
+                        <span>North America</span>
+                    </div>
+                    <div class="region-item">
+                        <span class="region-dot" style="background-color: #dc3545;"></span>
+                        <span>South America</span>
+                    </div>
+                    <div class="region-item">
+                        <span class="region-dot" style="background-color: #0066cc;"></span>
+                        <span>Oceania</span>
+                    </div>
+                </div>
+            </div>
+            <div class="locations-map">
+                <img src="images/locations_maps.png" alt="Global Operations Map" class="map-image">
+            </div>
+        </div>
+        <div class="locations-bottom-divider">
+            <svg viewBox="0 0 1440 150" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,150 Q360,60 720,80 T1440,70 L1440,150 Z" fill="#f5f5f5"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section">
+        <div class="container">
+            <div class="news-layout">
+                <div class="news-content-panel">
+                    <div class="red-line"></div>
+                    <h2>NEWS & ANNOUNCEMENTS</h2>
+                    <p class="news-subtitle">WHAT WE'RE UP TO</p>
+                    <p class="news-description">The global market continuously shifts and adapts to new technology and trends. Here at APL Logistics, we provide all the necessary updates that are important to your supply chain.</p>
+                    <a href="#" class="btn-view-all">
+                        VIEW ALL
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="news-carousel">
+                    <div class="carousel-container">
+                        <div class="news-card article-card">
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="card-link-wrapper">
+                                <div class="card-background"></div>
+                                <div class="card-content">
+                                    <span class="news-type">ARTICLES</span>
+                                    <h3>Latest Industry News and Updates</h3>
+                                    <p>Stay informed with the latest developments in global logistics, supply chain management, and international trade that impact your business operations...</p>
+                                    <span class="card-link">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="news-card article-card">
+                            <a href="https://www.ghanaports.gov.gh/media/news-details/513/badbplix/Deputy-Minister-of-Transport-Commends-GPHA-for-Successful-Roll-Out-of-24-Hour-Port-Operations" target="_blank" rel="noopener noreferrer" class="card-link-wrapper">
+                                <div class="card-background"></div>
+                                <div class="card-content">
+                                    <span class="news-type">ARTICLES</span>
+                                    <h3>Deputy Minister of Transport Commends GPHA for Successful Roll-Out of 24-Hour Port Operations</h3>
+                                    <p>The Deputy Minister of Transport, Hon. Dorcas Affo-Toffey has commended Ghana Ports and Harbour Authority (GPHA) for successfully rolling out the 24-hour port operations in line with Government's 24-Hour Economy Policy...</p>
+                                    <span class="card-link">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="news-card article-card">
+                            <a href="https://www.ghanaports.gov.gh/media/news-details/518/2su4aiut/Vice-President-of-Colombian-Leads-Business-Delegation-to-GPHA-to-Explore-Investment-Opportunities" target="_blank" rel="noopener noreferrer" class="card-link-wrapper">
+                                <div class="card-background"></div>
+                                <div class="card-content">
+                                    <span class="news-type">ARTICLES</span>
+                                    <h3>Vice President of Colombian Leads Business Delegation to GPHA to Explore Investment Opportunities</h3>
+                                    <p>The Vice President of Colombia, H.E. Francia Elena Márquez Mina, on Friday, 12th December 2025, led a high-level business delegation to the Ghana Ports and Harbours Authority (GPHA) as part of efforts to explore investment opportunities...</p>
+                                    <span class="card-link">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="carousel-nav">
+                        <button class="nav-arrow prev-arrow"><i class="fas fa-chevron-left"></i></button>
+                        <button class="nav-arrow next-arrow"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Solutions</h4>
+                    <ul>
+                        <li><a href="#">Order Management – Panom</a></li>
+                        <li><a href="#">Distribution & Fulfillment</a></li>
+                        <li><a href="#">Transportation</a></li>
+                        <li><a href="#">Customs Brokerage & Global Trade</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">Company Overview</a></li>
+                        <li><a href="#">Mission & Vision</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">News & Announcements</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Legal Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-social">
+                <h4>Stay connected with us</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="WeChat"><i class="fab fa-weixin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 APL Logistics Ltd, All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Do Not Sell My Data</a>
+                    <a href="#">Request Form</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Site Map</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent -->
+    <div class="cookie-consent" id="cookieConsent">
+        <div class="cookie-content">
+            <p>This website uses cookies to collect data and enhance your experience. Cookies are files stored in your browser and are used by websites to personalize your experience. Do you accept these cookies? <a href="#">For more information, please see our Cookie Policy.</a></p>
+            <div class="cookie-buttons">
+                <button class="btn-accept" id="acceptCookies">Yes</button>
+                <button class="btn-decline" id="declineCookies">No</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+

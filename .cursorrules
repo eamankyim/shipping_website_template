@@ -1,0 +1,230 @@
+# APL Logistics Website Clone - Design Rules
+
+## Project Overview
+This project is an exact clone of the APL Logistics website (https://www.apllogistics.com/). All design elements, layout, colors, typography, and functionality must match the original website exactly with no differences.
+
+## Design Principles
+
+### Color Palette
+- **Primary Color**: #003366 (Deep Navy Blue)
+- **Secondary Color**: #0066cc (Bright Blue)
+- **Text Color**: #333333 (Dark Gray)
+- **Light Gray Background**: #f5f5f5
+- **Border Color**: #dddddd
+- **White**: #ffffff
+- **Dark Gray**: #666666
+- **Hover Color**: #004488
+
+### Typography
+- **Font Family**: System fonts stack (-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif)
+- **Headings**: 
+  - H1: 48px (Hero), 36px (Section headers)
+  - H2: 28-36px
+  - H3: 20-24px
+  - H4: 16-18px
+- **Body Text**: 14-16px
+- **Line Height**: 1.6-1.8
+- **Section Labels**: 14px, uppercase, letter-spacing: 2px
+
+### Layout Guidelines
+
+#### Header
+- Sticky header with white background
+- Logo on the left, "Track & Trace" and "MY LOGIN" on the right
+- Horizontal navigation menu with dropdowns
+- Dropdown menus appear on hover
+- Mobile menu toggle (hamburger icon) for screens < 768px
+
+#### Hero Section
+- Full-width gradient background (primary to secondary color)
+- Centered text, white color
+- Large heading (48px)
+
+#### Section Structure
+- All sections use consistent padding: 80px vertical, 20px horizontal
+- Section headers: centered, max-width 800px
+- Section label: uppercase, letter-spaced, gray color
+- Section title: uppercase, large, primary color
+- Descriptive paragraph below title
+
+#### Grid Layouts
+- Markets Grid: 4 columns (auto-fit, minmax 250px)
+- Solutions Grid: 4 columns (auto-fit, minmax 280px)
+- Why Choose Grid: 3 columns (auto-fit, minmax 300px)
+- Features Grid: 5 columns (auto-fit, minmax 250px)
+- Locations Grid: Auto-fit columns (minmax 300px)
+- News Grid: Auto-fit columns (minmax 280px)
+
+#### Cards
+- White background
+- Box shadow: 0 2px 8px rgba(0,0,0,0.1)
+- Border radius: 8px
+- Hover effects: translateY(-5px) or translateX(5px)
+- Padding: 30-40px
+
+### Interactive Elements
+
+#### Buttons
+- **Primary Button**: 
+  - Background: Primary color (#003366)
+  - Text: White
+  - Padding: 12px 30px
+  - Border radius: 4px
+  - Hover: Darker shade (#004488)
+
+- **Secondary Button**:
+  - Background: Transparent
+  - Border: 2px solid primary color
+  - Text: Primary color
+  - Hover: Fill with primary color, text becomes white
+
+#### Dropdown Menus
+- Position: Absolute, below parent
+- Background: White
+- Box shadow: 0 4px 6px rgba(0,0,0,0.1)
+- Fade-in animation on hover
+- Each item has hover state with light gray background
+
+#### Modal (Track & Trace)
+- Full-screen overlay with semi-transparent black background
+- Centered modal with white background
+- Max-width: 500px
+- Border radius: 8px
+- Close button (X) in top-right corner
+- Form with select dropdown and text input
+
+### Spacing
+- Container max-width: 1200px
+- Section padding: 80px vertical
+- Card padding: 30-40px
+- Gap between grid items: 30px
+- Margin between sections: 60px
+
+### Responsive Design
+
+#### Mobile (< 768px)
+- Navigation becomes hamburger menu
+- Dropdowns stack vertically
+- Grids become single column
+- Section padding: 40px vertical
+- Font sizes reduced proportionally
+- Hero heading: 32px
+
+#### Tablet (768px - 1024px)
+- 2-column grids where appropriate
+- Adjusted padding and spacing
+
+### Components
+
+#### Track & Trace Modal
+- Triggered by "Track & Trace" link
+- Form fields:
+  - Tracking Type (select dropdown) - required
+  - Reference Number (text input)
+- Submit button: "Start Tracking"
+
+#### Cookie Consent
+- Fixed at bottom of page
+- Dark background with white text
+- Two buttons: "Yes" and "No"
+- Stored in localStorage
+- Only shows if not previously answered
+
+#### Newsletter Section
+- Dark background (primary color)
+- White text
+- Centered layout
+- Email input + Subscribe button
+- Max-width form: 500px
+
+#### Footer
+- Dark background (#1a1a1a)
+- Multi-column layout (auto-fit, minmax 200px)
+- Social media icons in center
+- Copyright and legal links at bottom
+- Gray text (#ccc, #999)
+
+### Animations & Transitions
+- All hover effects: 0.3s transition
+- Dropdown menus: fade-in with translateY
+- Card hovers: translateY(-5px) or translateX(5px)
+- Scroll animations: fade-in with translateY(20px)
+- Smooth scrolling for anchor links
+
+### Content Sections (In Order)
+1. Header (sticky)
+2. Hero Section
+3. Markets We Serve
+4. Our Solutions
+5. Why Choose Us
+6. Where We Operate
+7. News & Announcements
+8. Newsletter Subscription
+9. Footer
+10. Cookie Consent (overlay)
+
+### Icons
+- Use Font Awesome 6.4.0 (CDN)
+- Chevron down for dropdowns
+- Social media icons (LinkedIn, YouTube, Instagram, WeChat)
+
+### Accessibility
+- Semantic HTML5 elements
+- ARIA labels for icons
+- Keyboard navigation support
+- Focus states on interactive elements
+- Alt text for images (when added)
+
+## Code Standards
+
+### HTML
+- Semantic markup
+- Proper heading hierarchy
+- Accessible form labels
+- Descriptive link text
+
+### CSS
+- Use CSS variables for colors
+- Mobile-first responsive design
+- BEM-like naming convention
+- Organized by component sections
+
+### JavaScript
+- Vanilla JavaScript (no frameworks)
+- Event delegation where appropriate
+- LocalStorage for cookie consent
+- Smooth scroll behavior
+- Intersection Observer for animations
+
+## File Structure
+```
+/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── .cursorrules
+```
+
+## Testing Checklist
+- [ ] All sections match original layout
+- [ ] Colors match exactly
+- [ ] Typography matches
+- [ ] Responsive design works on mobile, tablet, desktop
+- [ ] Dropdown menus function correctly
+- [ ] Track & Trace modal works
+- [ ] Cookie consent appears and stores preference
+- [ ] Newsletter form works
+- [ ] All links are functional
+- [ ] Smooth scrolling works
+- [ ] Hover effects are smooth
+- [ ] No visual differences from original
+
+## Notes
+- This is an exact clone - any deviations from the original design must be avoided
+- All content text should match the original website
+- Maintain the same visual hierarchy and spacing
+- Ensure cross-browser compatibility
+- Optimize for performance while maintaining exact visual match
+
